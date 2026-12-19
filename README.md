@@ -21,7 +21,7 @@ Posts come from Bluesky, used as a representative sample of public social media 
 since it offers a free, open stream of all public posts with user-selected language tags.
 Post text is never stored.
 
-Live dashboard at https://huggingface.co/spaces/iafoslien/social-language-monitor
+The live dashboard ran on Hugging Face Spaces from November to December 2026.
 
 ## What the dashboard shows
 
